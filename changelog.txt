@@ -1,0 +1,2 @@
+1.0.0
+(Windows) Made a working automated script for fishing in Minecraft.
